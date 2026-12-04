@@ -40,6 +40,10 @@ Each PDF must be under 25 MB to upload in the browser. Compress large PDFs befor
 
 For published papers, check each journal's sharing policy: Elsevier (JEEM, Forest Policy and Economics) and Cambridge (EDE) usually allow only the accepted manuscript on a personal site. The "Downloaded from … Indiana University" stamps were removed from the PNAS and Health Affairs Scholar PDFs; strip them from any new library download before posting.
 
+## Preview locally
+
+Before uploading, open the local files in Chrome, e.g. `open -a "Google Chrome" teaching.html`; the links to the PDFs work locally. A PDF can be opened at a given page with `open -a "Google Chrome" "file://$PWD/slides/e340-lecture-01.pdf#page=7"` (page 7 is a video slide).
+
 ## Update the live site
 
 Upload the changed files with **Add file → Upload files** (same names replace the old ones), then wait 1–2 minutes and hard-refresh with **Cmd + Shift + R**.
@@ -56,7 +60,17 @@ Upload the changed files with **Add file → Upload files** (same names replace 
 - `style.css` — new "Students page" styles at the end (cache number now `?v=12`)
 - `index.html`, `research.html`, `map.html`, `teaching.html`, `workshop.html` — only the `style.css?v=12` change
 
-Not for upload yet (pilots, not linked): `research-pilot.html`, `resources-pilot.html`, folder `images/papers/`.
+**Also waiting to upload (changed locally on 2026-11-20):**
+- `teaching.html` — new "Lecture Slides" section (28 PDFs) and a "Slides" link on the E340 row
+- folder `slides/` — `e340-lecture-01.pdf` … `e340-lecture-29.pdf` (no 17: midterm exam), about 48 MB in total. Upload the folder in two or three batches if GitHub's web upload complains.
+
+**Also waiting to upload (changed locally on 2026-12-01):**
+- `research.html`, `map.html`, `cv.pdf` — "The Agrarian Cost of Groundwater Depletion in India" (with Prashikdivya Gajbhiye and Matt Woerman) removed for now from the Research page, the Research Map (India) and the CV. To bring it back, re-add the `<li>` in `research.html` (status "Under review", "Email me for draft" link), the `['Water', …]` line under India in `map.html`, and the `\paper{…}` entry after the Tennessee soil paper in `shinde-cv.tex`. David A. Keiser may be added as a coauthor when it returns.
+
+**Also waiting to upload (changed locally on 2026-12-04):**
+- `research.html`, `map.html`, `cv.pdf` — two new working papers (with Tengda Gong and Hugo Sant'Anna), "Email me for draft" links: "Save a Tree, Lose a Job? Green Credit Conditionality and Formal Employment in the Brazilian Amazon" and "Temperature Extremes, Mortality, and Adaptation in Brazil". Both added under Brazil on the Research Map and to the CV. Also upload `README.md`.
+
+Not for upload (local only): `research-pilot.html` (4-paper text-summary pilot for the Research page, not approved yet), `resources-pilot.html` (old Students draft, now out of date; safe to delete), folder `images/papers/`.
 
 Clear this list once they are live.
 
@@ -68,9 +82,10 @@ On GitHub, open any file → pencil icon → edit → **Commit changes**. The si
 
 - New paper: copy one `<li>` in `research.html` and change the text. Format: title, then "(with coauthors) Year. *Journal*, volume: pages." and the links. If it is recent, also update "Recent papers" in `index.html`.
 - New course: copy one `<article class="row">` in `teaching.html`.
+- Update the lecture slides: in `~/Documents/_teaching/SPEA-E340/2027_1_Spring/01_lectures/E340_Spring_2027_Final_Slides/`, run `Rscript build_web_pdfs.R` (all decks, or e.g. `Rscript build_web_pdfs.R 04 19`), then `/opt/anaconda3/bin/python3 shrink_web_pdfs.py`. That writes the PDFs straight into `slides/` here. The web versions show each video as a clickable picture with its YouTube link, and draw graphs as vectors.
 - Update the book sample: rebuild `E340_Textbook/build/sample_ch01/sample_ch01.tex` (latexmk, with `TEXINPUTS=style/vendor//:`), then copy the PDF to `book/e340-book-chapter1-sample.pdf`.
 - Update the CV: edit `~/Documents/_work_docs/cv/shinde-cv.tex`, run `pdflatex shinde-cv.tex` there (or use Overleaf), copy `shinde-cv.pdf` here as `cv.pdf`, then upload `cv.pdf`. Keep paper titles and status the same as `research.html`.
-- New student resource: add an `<li>` under the right `<p class="sub">` group in `resources.html`; check the link opens first.
+- New student resource: add an `<li>` to the right step (or under the right `<p class="sub">` group) in `resources.html`; check the link opens first. Use simple language and no contractions.
 - Coauthor names: copy them exactly as printed on the paper (e.g. "Mohammad Mainul Hoque", "Elaine L. Hill", "Isaiah Bryant-Sheth", "Danae Hernandez-Cortes"); for grants and unpublished work, check each person's own web page.
 - Titles, coauthor order and years follow the journal record (Crossref/DOI) for published papers and the CV for working papers. Keep `index.html` and `research.html` consistent.
 - New paper also goes on the map: add a `['Topic', 'Title']` line under its country in the `REGIONS` list at the bottom of `map.html` (topics: Land, Forests, Water, Climate, Health, Pollution). A new country: add its 3-letter code to `REGIONS`.
@@ -95,9 +110,9 @@ Buy a domain (e.g., nileshshinde.com, ~$12/yr), then GitHub **Settings → Pages
 | cv.pdf | CV (linked from Home; built from `~/Documents/_work_docs/cv/shinde-cv.tex`) |
 | research.html | Research: journal articles, book chapters, working papers |
 | map.html | Research Map: world map with study countries shaded; clicking a country lists its papers with topic labels (uses data/countries.geojson, Natural Earth) |
-| teaching.html | Teaching: E340 row (syllabus) + "Course Book" paragraph (Chapter 1 sample PDF in `book/`; full draft by email only) |
+| teaching.html | Teaching: E340 row (syllabus, slides) + "Lecture Slides" (28 PDFs in `slides/`, Spring 2027) + "Course Book" paragraph (Chapter 1 sample PDF in `book/`; full draft by email only) |
 | workshop.html | Community: Social Cost of Water Pollution Workshop, Dhar India Studies Program, CLACS |
-| resources.html | Students: working with me + getting started in research (four steps that expand on click; each is a `<details>` block). Step 4 "Work with spatial, satellite and survey data" has sub-groups (`<p class="sub">`): Learn the tools, Open satellite and geospatial data, Satellite data in economics, Survey data |
+| resources.html | Students: general advice first, then a short note about working with me. Order: intro → "Plan your path" (two boxes: undergraduates, graduate students; `.tracks.two`) → "Getting started in research" (six steps that expand on click; each is a `<details>` block that starts with an "Undergraduates: … Graduate students: …" line, `<p class="lvl">`) → "Research with me" (short list for IU undergraduates, master's and Ph.D. students, plus one email line). Steps: 1 Start with a question, 2 Learn causal inference (The Remix, Chernozhukov et al. book), 3 Build your coding skills, 4 Work with spatial, satellite and survey data (sub-groups `<p class="sub">`), 5 Learn the physical side, 6 Write, share and reproduce. Writing rules: simple language, no contractions; Ph.D. applicants are pointed to O'Neill admissions, not asked to email. Styles: "Students page" block at the end of `style.css`. |
 | style.css | All styling (IU crimson #990000 accent on white) |
 | data/countries.geojson | Country outlines for the Research Map (Natural Earth, public domain) |
 
