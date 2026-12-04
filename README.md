@@ -6,7 +6,7 @@ Plain HTML + CSS. No build step. Hosted free on GitHub Pages.
 
 1. Sign in to GitHub as **n-nshinde**.
 2. Click **+ → New repository**. Name it exactly `n-nshinde.github.io`. Set it to **Public**. Click **Create repository**.
-3. On the new repo page click **uploading an existing file**. Drag in everything inside this folder, including the `papers`, `images`, `syllabi`, `book` and `data` folders. Click **Commit changes**.
+3. On the new repo page click **uploading an existing file**. Drag in everything inside this folder, including the `papers`, `images`, `syllabi`, `book` and `data` folders, except the items under "Do NOT upload" below. Click **Commit changes**.
 4. Go to **Settings → Pages**. Under "Build and deployment", Source = **Deploy from a branch**, Branch = **main**, folder **/ (root)**. Save.
 5. After 1–2 minutes your site is live at **https://n-nshinde.github.io**.
 
@@ -42,35 +42,27 @@ For published papers, check each journal's sharing policy: Elsevier (JEEM, Fores
 
 ## Preview locally
 
-Before uploading, open the local files in Chrome, e.g. `open -a "Google Chrome" teaching.html`; the links to the PDFs work locally. A PDF can be opened at a given page with `open -a "Google Chrome" "file://$PWD/slides/e340-lecture-01.pdf#page=7"` (page 7 is a video slide).
+Before uploading, open the local files in Chrome, e.g. `open -a "Google Chrome" teaching.html`; the links to the PDFs work locally.
 
 ## Update the live site
 
 Upload the changed files with **Add file → Upload files** (same names replace the old ones), then wait 1–2 minutes and hard-refresh with **Cmd + Shift + R**.
 
-**Waiting to upload (changed locally on 2026-11-14):**
-- `index.html`, `style.css` (Home highlights are text only; do NOT upload `images/highlights/`)
-- `research.html`, `map.html`, `teaching.html`, `workshop.html`, `resources.html` — `style.css?v=10`; irrigation title, Hoque name, chapter "PDF" label
-- `cv.pdf` — corrected coauthor names, Matt Woerman on Agrarian Cost, irrigation title
+**Waiting to upload (all local changes since the last upload, 2026-11-14 to 2026-12-04):**
+- `index.html` — Home highlights are text only; bio, page title and description now say "environmental and development economist"; Research overview rewritten; irrigation highlight moved up; `style.css?v=12`
+- `research.html` — sorted by type (Journal Articles, Book Chapters, Working Papers); irrigation title, Hoque name, chapter "PDF" label; "The Agrarian Cost of Groundwater Depletion in India" removed for now; two new working papers with Tengda Gong and Hugo Sant'Anna ("Save a Tree, Lose a Job?…" and "Temperature Extremes, Mortality, and Adaptation in Brazil", "Email me for draft"); "Under review" removed from all working papers (only the two "Revise and resubmit" keep a status); description mentions environmental and development economics
+- `map.html` — Agrarian Cost removed (India); the two new papers added under Brazil (Forests, Health)
+- `resources.html` — new Students page (general advice first, "Research with me" at the end); intro says environmental and development economics; NEUDC link next to AERE
+- `teaching.html` — Lecture Slides section and "Slides" link removed (2026-12-04); `style.css?v=12`
+- `workshop.html` — only the `style.css?v=12` change
+- `style.css` — "Students page" styles at the end
+- `cv.pdf` — corrected coauthor names, irrigation title, Agrarian Cost removed, two new working papers
 - `papers/chapter2022-tree-cover-andhra-pradesh.pdf` — published Routledge chapter
 - `README.md`
 
-**Also waiting to upload (changed locally on 2026-11-18):**
-- `resources.html` — new Students page: general advice ("Plan your path"), "Research with me" at the end, steps 5–6, The Remix, Chernozhukov book, Data Science for Public Policy
-- `style.css` — new "Students page" styles at the end (cache number now `?v=12`)
-- `index.html`, `research.html`, `map.html`, `teaching.html`, `workshop.html` — only the `style.css?v=12` change
+**Do NOT upload:** folder `slides/` (slides taken off the site 2026-12-04), `images/highlights/`, `images/papers/`, `research-pilot.html` (4-paper text-summary pilot, not approved), `resources-pilot.html` (old Students draft; safe to delete), and the two unlinked publisher PDFs `papers/jeem2026-land-registration-conflict.pdf` and `papers/ede2026-snowpack-winter-wheat.pdf`.
 
-**Also waiting to upload (changed locally on 2026-11-20):**
-- `teaching.html` — new "Lecture Slides" section (28 PDFs) and a "Slides" link on the E340 row
-- folder `slides/` — `e340-lecture-01.pdf` … `e340-lecture-29.pdf` (no 17: midterm exam), about 48 MB in total. Upload the folder in two or three batches if GitHub's web upload complains.
-
-**Also waiting to upload (changed locally on 2026-12-01):**
-- `research.html`, `map.html`, `cv.pdf` — "The Agrarian Cost of Groundwater Depletion in India" (with Prashikdivya Gajbhiye and Matt Woerman) removed for now from the Research page, the Research Map (India) and the CV. To bring it back, re-add the `<li>` in `research.html` (status "Under review", "Email me for draft" link), the `['Water', …]` line under India in `map.html`, and the `\paper{…}` entry after the Tennessee soil paper in `shinde-cv.tex`. David A. Keiser may be added as a coauthor when it returns.
-
-**Also waiting to upload (changed locally on 2026-12-04):**
-- `research.html`, `map.html`, `cv.pdf` — two new working papers (with Tengda Gong and Hugo Sant'Anna), "Email me for draft" links: "Save a Tree, Lose a Job? Green Credit Conditionality and Formal Employment in the Brazilian Amazon" and "Temperature Extremes, Mortality, and Adaptation in Brazil". Both added under Brazil on the Research Map and to the CV. Also upload `README.md`.
-
-Not for upload (local only): `research-pilot.html` (4-paper text-summary pilot for the Research page, not approved yet), `resources-pilot.html` (old Students draft, now out of date; safe to delete), folder `images/papers/`.
+**To bring back "The Agrarian Cost of Groundwater Depletion in India"** (with Prashikdivya Gajbhiye and Matt Woerman; removed 2026-12-01): re-add the `<li>` in `research.html` (no status line, "Email me for draft" link), the `['Water', …]` line under India in `map.html`, and the `\paper{…}` entry after the Tennessee soil paper in `shinde-cv.tex`. David A. Keiser may be added as a coauthor when it returns.
 
 Clear this list once they are live.
 
@@ -80,9 +72,9 @@ Every page loads `style.css?v=12`. After changing `style.css`, bump the number (
 
 On GitHub, open any file → pencil icon → edit → **Commit changes**. The site updates in about a minute.
 
-- New paper: copy one `<li>` in `research.html` and change the text. Format: title, then "(with coauthors) Year. *Journal*, volume: pages." and the links. If it is recent, also update "Recent papers" in `index.html`.
+- New paper: copy one `<li>` in the right section of `research.html` (Journal Articles, Book Chapters or Working Papers) and change the text. Show a status for working papers only if it is "Revise and resubmit at *Journal*"; do not write "Under review". Format: title, then "(with coauthors) Year. *Journal*, volume: pages." and the links. If it is recent, also consider a one-line finding under "Highlights from recent work" in `index.html`.
 - New course: copy one `<article class="row">` in `teaching.html`.
-- Update the lecture slides: in `~/Documents/_teaching/SPEA-E340/2027_1_Spring/01_lectures/E340_Spring_2027_Final_Slides/`, run `Rscript build_web_pdfs.R` (all decks, or e.g. `Rscript build_web_pdfs.R 04 19`), then `/opt/anaconda3/bin/python3 shrink_web_pdfs.py`. That writes the PDFs straight into `slides/` here. The web versions show each video as a clickable picture with its YouTube link, and draw graphs as vectors.
+- Lecture slides (not on the site since 2026-12-04; to bring them back, re-add a "Lecture Slides" section to `teaching.html`): in `~/Documents/_teaching/SPEA-E340/2027_1_Spring/01_lectures/E340_Spring_2027_Final_Slides/`, run `Rscript build_web_pdfs.R` (all decks, or e.g. `Rscript build_web_pdfs.R 04 19`), then `/opt/anaconda3/bin/python3 shrink_web_pdfs.py`. That writes the PDFs straight into `slides/` here. The web versions show each video as a clickable picture with its YouTube link, and draw graphs as vectors.
 - Update the book sample: rebuild `E340_Textbook/build/sample_ch01/sample_ch01.tex` (latexmk, with `TEXINPUTS=style/vendor//:`), then copy the PDF to `book/e340-book-chapter1-sample.pdf`.
 - Update the CV: edit `~/Documents/_work_docs/cv/shinde-cv.tex`, run `pdflatex shinde-cv.tex` there (or use Overleaf), copy `shinde-cv.pdf` here as `cv.pdf`, then upload `cv.pdf`. Keep paper titles and status the same as `research.html`.
 - New student resource: add an `<li>` to the right step (or under the right `<p class="sub">` group) in `resources.html`; check the link opens first. Use simple language and no contractions.
@@ -110,7 +102,7 @@ Buy a domain (e.g., nileshshinde.com, ~$12/yr), then GitHub **Settings → Pages
 | cv.pdf | CV (linked from Home; built from `~/Documents/_work_docs/cv/shinde-cv.tex`) |
 | research.html | Research: journal articles, book chapters, working papers |
 | map.html | Research Map: world map with study countries shaded; clicking a country lists its papers with topic labels (uses data/countries.geojson, Natural Earth) |
-| teaching.html | Teaching: E340 row (syllabus, slides) + "Lecture Slides" (28 PDFs in `slides/`, Spring 2027) + "Course Book" paragraph (Chapter 1 sample PDF in `book/`; full draft by email only) |
+| teaching.html | Teaching: E340 row (syllabus) + "Course Book" paragraph (Chapter 1 sample PDF in `book/`; full draft by email only) |
 | workshop.html | Community: Social Cost of Water Pollution Workshop, Dhar India Studies Program, CLACS |
 | resources.html | Students: general advice first, then a short note about working with me. Order: intro → "Plan your path" (two boxes: undergraduates, graduate students; `.tracks.two`) → "Getting started in research" (six steps that expand on click; each is a `<details>` block that starts with an "Undergraduates: … Graduate students: …" line, `<p class="lvl">`) → "Research with me" (short list for IU undergraduates, master's and Ph.D. students, plus one email line). Steps: 1 Start with a question, 2 Learn causal inference (The Remix, Chernozhukov et al. book), 3 Build your coding skills, 4 Work with spatial, satellite and survey data (sub-groups `<p class="sub">`), 5 Learn the physical side, 6 Write, share and reproduce. Writing rules: simple language, no contractions; Ph.D. applicants are pointed to O'Neill admissions, not asked to email. Styles: "Students page" block at the end of `style.css`. |
 | style.css | All styling (IU crimson #990000 accent on white) |
