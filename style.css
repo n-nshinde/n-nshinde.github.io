@@ -99,11 +99,6 @@ h2 { margin: 0; font-size: 22px; font-weight: 600; }
 .plist .hl { margin: 2px 0 0; font-size: 14px; color: var(--crimson); }
 @media (max-width: 640px) { .plist li { grid-template-columns: 1fr; } }
 
-/* ---------- resources ---------- */
-.resource-group { margin-bottom: 28px; }
-.resource-group ul { margin: 8px 0 0; padding-left: 20px; }
-.resource-group li { margin: 4px 0; }
-
 /* ---------- footer ---------- */
 .site-footer { border-top: 1px solid var(--line); margin-top: 48px; }
 .site-footer .wrap { padding-top: 20px; padding-bottom: 28px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: 14px; color: var(--muted); }
@@ -112,8 +107,6 @@ h2 { margin: 0; font-size: 22px; font-weight: 600; }
   .hero { padding: 36px 0 28px; }
   .lede { font-size: 17px; }
 }
-.resource-group .eyebrow { margin-top: 12px; font-weight: 600; color: var(--ink); }
-.resource-group.prose h2 { margin-top: 0; }
 .plist li { display: block; }
 .plist .by em { font-style: italic; color: var(--crimson); }
 .hero-text p { margin: 0; }
@@ -126,57 +119,4 @@ h2 { margin: 0; font-size: 22px; font-weight: 600; }
 .highlights p { margin: 0; font-size: 15px; color: var(--ink-2); line-height: 1.55; }
 .highlights .ttl { font-size: 16px; font-weight: 600; color: var(--ink); margin-bottom: 2px; }
 
-/* Research map */
-.rmap { height: 480px; border: 1px solid var(--line); border-radius: 4px; font-family: var(--sans); }
-@media (max-width: 600px) { .rmap { height: 300px; } }
-.map-credit { margin-top: 12px; font-size: 13px; color: var(--muted); }
-.leaflet-container .pop-h { margin: 0 0 6px; font-size: 14px; font-weight: 600; color: var(--ink); }
-.leaflet-container .pop-h span { font-weight: 400; color: var(--muted); }
-.leaflet-container .pop-l { margin: 0 0 8px; padding-left: 16px; font-size: 13px; line-height: 1.45; color: var(--ink-2); }
-.leaflet-container .pop-l li { margin: 3px 0; }
 
-/* Students: collapsible steps */
-.steps { padding-top: 12px; }
-.steps > h2 { margin-bottom: 8px; }
-.step { border-bottom: 1px solid var(--line); }
-.step:first-of-type { border-top: 1px solid var(--line); }
-.step summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; font-size: 17px; font-weight: 600; color: var(--ink); }
-.step summary::-webkit-details-marker { display: none; }
-.step summary::after { content: "+"; font-weight: 400; font-size: 20px; line-height: 1; color: var(--crimson); }
-.step[open] summary::after { content: "−"; }
-.step summary:hover { color: var(--crimson); }
-.step > ul, .step > .prose { margin: 0 0 18px; }
-.step > ul { padding-left: 20px; max-width: 720px; color: var(--ink-2); }
-.step li { margin: 5px 0; }
-.step .prose p { margin: 0; }
-.step .sub { margin: 4px 0 4px; font-size: 14px; font-weight: 600; color: var(--ink); }
-#students { padding-top: 40px; }
-
-/* Map page: topic label in popups */
-.leaflet-container .pop-l .topic { margin-right: 5px; font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--crimson); }
-.leaflet-container a { color: var(--crimson); }
-
-/* Highlight figures (cropped from each paper) */
-.highlights li.has-fig { display: grid; grid-template-columns: minmax(0,1fr) 240px; gap: 20px; align-items: center; }
-.hl-fig { display: block; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; background: #fff; }
-.hl-fig img { display: block; width: 100%; height: auto; }
-@media (max-width: 640px) { .highlights li.has-fig { grid-template-columns: 1fr; gap: 10px; } }
-
-/* Students page */
-.students-page h2 { font-size: 22px; margin: 32px 0 12px; }
-.tracks { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; }
-.tracks.two { grid-template-columns: repeat(2, minmax(0,1fr)); }
-.track { border: 1px solid var(--line); border-top: 3px solid var(--crimson); border-radius: 4px; padding: 14px 16px; font-size: 14.5px; color: var(--ink-2); line-height: 1.55; }
-.track h3 { margin: 0 0 8px; font-size: 16px; color: var(--ink); }
-.track p { margin: 0 0 8px; }
-.track .k { margin: 10px 0 2px; font-size: 12.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
-.track ul { margin: 0; padding-left: 18px; }
-.track li { margin: 6px 0; }
-.send { max-width: 760px; font-size: 15px; color: var(--ink-2); margin: 16px 0 0; }
-.lvl { margin: 0 0 12px; font-size: 14.5px; color: var(--ink-2); background: #FAFAFA; border-left: 3px solid var(--line); padding: 8px 12px; max-width: 720px; }
-.steps-note { margin: 0 0 12px; font-size: 15px; color: var(--muted); }
-.step > .prose { margin-bottom: 10px; }
-@media (max-width: 760px) { .tracks, .tracks.two { grid-template-columns: 1fr; } }
-.me-list { margin: 0; padding-left: 20px; max-width: 760px; color: var(--ink-2); font-size: 15.5px; line-height: 1.65; }
-.me-list li { margin: 8px 0; }
-.students-page .me { padding-top: 12px; }
