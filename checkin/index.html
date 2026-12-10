@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>E340 check-in</title>
+<script>
+  // The QR codes on the E340 slides point here (?session=N). This page forwards
+  // to the Shiny app, keeping ?session=N. If the app ever moves, change APP only.
+  var APP = "https://nnshinde.shinyapps.io/class-app/";   // <-- set after deploying
+  if (APP.indexOf("ACCOUNT") === -1) location.replace(APP + location.search);
+</script>
+<style>body{font-family:system-ui,sans-serif;max-width:32rem;margin:3rem auto;padding:0 1rem;font-size:1.2rem}</style>
+</head>
+<body>
+<h1>E340 check-in</h1>
+<p id="msg">Opening the check-in app…</p>
+<script>
+  if (APP.indexOf("ACCOUNT") !== -1) document.getElementById("msg").textContent = "The check-in app is not live yet.";
+  else document.getElementById("msg").innerHTML = 'If nothing happens, <a href="' + APP + location.search + '">tap here</a>.';
+</script>
+</body>
+</html>
