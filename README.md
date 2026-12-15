@@ -1,108 +1,93 @@
 # Nilesh Shinde — academic website
 
-Plain HTML + CSS. No build step. Hosted free on GitHub Pages.
+Plain HTML + CSS. No build step. Hosted free on GitHub Pages at **https://n-nshinde.github.io**.
 
-## Put it online (one time, ~10 minutes)
-
-1. Sign in to GitHub as **n-nshinde**.
-2. Click **+ → New repository**. Name it exactly `n-nshinde.github.io`. Set it to **Public**. Click **Create repository**.
-3. On the new repo page click **uploading an existing file**. Drag in everything inside this folder, including the `papers`, `images`, `syllabi` and `book` folders. Click **Commit changes**.
-4. Go to **Settings → Pages**. Under "Build and deployment", Source = **Deploy from a branch**, Branch = **main**, folder **/ (root)**. Save.
-5. After 1–2 minutes your site is live at **https://n-nshinde.github.io**.
-
-## Files on the site
-
-- **Photo:** `images/shinde.jpg`.
-- **Home highlights:** text only, one short finding per paper (no figures, by choice).
-- **Syllabus:** `syllabi/e340-syllabus.pdf`.
-- **CV:** `cv.pdf`, linked from the Home page ("CV" button). Source: `~/Documents/_work_docs/cv/shinde-cv.tex` (kept outside this folder). Plain black-and-white economics style (modeled on Joseph Shapiro's CV). By choice it has no years for degrees, positions or student awards, and no phone, address, personal email, ORCID or Google Scholar.
-- **Book sample:** `book/e340-book-chapter1-sample.pdf` (Chapter 1 of the E340 textbook draft, notes hidden). Rebuild from `E340_Textbook/build/sample_ch01/sample_ch01.tex`; the full draft is shared by email only.
-- **Paper PDFs** live in `papers/`, named `venueYEAR-short-title.pdf` for published papers, `rr-short-title.pdf` for revise-and-resubmits and `wp-short-title.pdf` for working papers:
-
-| Paper | File |
-|---|---|
-| JEEM 2025 — Beyond the Canopy | papers/jeem2025-beyond-the-canopy.pdf |
-| PNAS 2023 — Collective Property Rights | papers/pnas2023-collective-property-rights.pdf |
-| Health Affairs Scholar 2026 — Primary Care and Weather | papers/has2026-primary-care-weather.pdf |
-| FPE 2024 — Tree Plantations in Sub-Saharan Africa | papers/fpe2024-tree-plantations.pdf |
-| Book chapter 2022 — Tree Cover in Andhra Pradesh (published Routledge chapter, labelled "PDF") | papers/chapter2022-tree-cover-andhra-pradesh.pdf |
-| R&R JDE — Unintended Benefits of Large Irrigation Projects (SSRN 5439837) | papers/rr-irrigation-groundwater-recharge.pdf |
-| WP — Gross External Damages of Water Pollution | papers/wp-water-pollution-damages.pdf |
-| WP — Clearing to Claim (RCI WP 14) | papers/wp-clearing-to-claim.pdf |
-| WP — Local Governance in Brazil | papers/wp-local-governance-brazil.pdf |
-| WP — Drought-Induced Deforestation | papers/wp-drought-deforestation.pdf |
-
-Papers without a PDF show an "Email me for draft" link instead ("Email me for a copy" for the two non-open-access published papers). To post a draft later, put the PDF in `papers/` and change that link to `<a href="papers/wp-short-title.pdf">Working paper draft</a>`.
-
-Each PDF must be under 25 MB to upload in the browser. Compress large PDFs before uploading (downsample images to ~150 dpi); the current files are all under 5 MB (the two newest were compressed to 150 dpi on 2026-10-27).
-
-For published papers, check each journal's sharing policy: Elsevier (JEEM, Forest Policy and Economics) and Cambridge (EDE) usually allow only the accepted manuscript on a personal site. The "Downloaded from … Indiana University" stamps were removed from the PNAS and Health Affairs Scholar PDFs; strip them from any new library download before posting.
-
-## Preview locally
-
-Before uploading, open the local files in Chrome, e.g. `open -a "Google Chrome" teaching.html`; the links to the PDFs work locally.
-
-## Update the live site
-
-Upload the changed files with **Add file → Upload files** (same names replace the old ones), then wait 1–2 minutes and hard-refresh with **Cmd + Shift + R**.
-
-**Waiting to upload (all local changes since the last upload, 2026-11-14 to 2026-12-06):**
-- **DELETE on GitHub** (2026-12-06 minimalist redesign; copies are in `~/Documents/_work_docs/site-archive/`): `map.html`, `workshop.html`, `resources.html`, folder `data/`, and — if they were ever uploaded — `research-pilot.html`, `resources-pilot.html`, folders `slides/`, `images/highlights/`, `images/papers/`, and `papers/jeem2026-land-registration-conflict.pdf`, `papers/ede2026-snowpack-winter-wheat.pdf`
-- `index.html` — menu is now Home · Research · Teaching; "Research overview" removed; "O'Neill profile" button removed; bio adds the Water Pollution Workshop and one line for students (Ph.D. admissions through O'Neill); Home highlights text only; "environmental and development economist"; irrigation highlight moved up; `style.css?v=13`
-- `research.html` — same menu; `style.css?v=13`; Google Scholar line removed from intro; sorted by type (Journal Articles, Book Chapters, Working Papers); irrigation title, Hoque name, chapter "PDF" label; Agrarian Cost removed for now; "Under review" removed (only "Revise and resubmit" keeps a status); papers without a draft or submission removed (Forest Disease, Cassava, Tennessee soil, Save a Tree, Temperature Extremes — still in the CV under Work in Progress)
-- `teaching.html` — same menu; Lecture Slides removed (2026-12-04); `style.css?v=13`
-- `sitemap.xml` — only Home, Research, Teaching
-- `style.css` — styles for the removed pages (Map, Students, highlight figures) deleted; version now v=13
-- `cv.pdf` — corrected coauthor names, irrigation title, Agrarian Cost removed, Gong/Sant'Anna papers added; five papers moved to Work in Progress (2026-12-06)
-- `papers/chapter2022-tree-cover-andhra-pradesh.pdf` — published Routledge chapter
-- `README.md`
-
-**Removed pages (2026-12-06), kept in `~/Documents/_work_docs/site-archive/`:** Map (`map-2026-12-06/`), Community and Students pages, pilots, slides, highlight figures and the two publisher PDFs (`removed-2026-12-06/`). A full copy of the site before the redesign is in `site-before-minimal-2026-12-06/`.
-
-**To bring back "The Agrarian Cost of Groundwater Depletion in India"** (with Prashikdivya Gajbhiye and Matt Woerman; removed 2026-12-01): re-add the `<li>` in `research.html` (no status line, "Email me for draft" link), and the `\paper{…}` entry after the Tennessee soil paper in `shinde-cv.tex`. David A. Keiser may be added as a coauthor when it returns.
-
-Clear this list once they are live.
-
-Every page loads `style.css?v=13`. After changing `style.css`, bump the number (`?v=14`, …) in all three HTML files so browsers fetch the new styles.
-
-## Edit later
-
-On GitHub, open any file → pencil icon → edit → **Commit changes**. The site updates in about a minute.
-
-- New paper: copy one `<li>` in the right section of `research.html` (Journal Articles, Book Chapters or Working Papers) and change the text. Show a status for working papers only if it is "Revise and resubmit at *Journal*"; do not write "Under review". Format: title, then "(with coauthors) Year. *Journal*, volume: pages." and the links. If it is recent, also consider a one-line finding under "Highlights from recent work" in `index.html`.
-- New course: copy one `<article class="row">` in `teaching.html`.
-- Lecture slides (not on the site since 2026-12-04; to bring them back, re-add a "Lecture Slides" section to `teaching.html`): in `~/Documents/_teaching/SPEA-E340/2027_1_Spring/01_lectures/E340_Spring_2027_Final_Slides/`, run `Rscript build_web_pdfs.R` (all decks, or e.g. `Rscript build_web_pdfs.R 04 19`), then `/opt/anaconda3/bin/python3 shrink_web_pdfs.py`. That writes the PDFs straight into `slides/` here. The web versions show each video as a clickable picture with its YouTube link, and draw graphs as vectors.
-- Update the book sample: rebuild `E340_Textbook/build/sample_ch01/sample_ch01.tex` (latexmk, with `TEXINPUTS=style/vendor//:`), then copy the PDF to `book/e340-book-chapter1-sample.pdf`.
-- Update the CV: edit `~/Documents/_work_docs/cv/shinde-cv.tex`, run `pdflatex shinde-cv.tex` there (or use Overleaf), copy `shinde-cv.pdf` here as `cv.pdf`, then upload `cv.pdf`. Keep paper titles and status the same as `research.html`.
-- Coauthor names: copy them exactly as printed on the paper (e.g. "Mohammad Mainul Hoque", "Elaine L. Hill", "Isaiah Bryant-Sheth", "Danae Hernandez-Cortes"); for grants and unpublished work, check each person's own web page.
-- Titles, coauthor order and years follow the journal record (Crossref/DOI) for published papers and the CV for working papers. Keep `index.html` and `research.html` consistent.
-
-## Design
-
-The look is deliberately simple: IBM Plex Sans, IU crimson links, one accent colour. A Joseph Shapiro-style theme (Georgia serif, black text, blue links, uppercase headings, indented coauthor/journal lines) was previewed on 2026-11-14 and not adopted for now; it is a ~60-line CSS override on `style.css` if you want it later.
-
-## Repository visibility
-
-GitHub Pages on the free plan needs a public repo. A private repo with a public site needs GitHub Pro. Everything in the repo is already public through the site, so keeping it public is fine.
-
-## Optional: custom domain
-
-Buy a domain (e.g., nileshshinde.com, ~$12/yr), then GitHub **Settings → Pages → Custom domain** and follow the DNS instructions shown there.
+The site is deliberately minimal (redesigned 2026-12-06): three pages — **Home · Research · Teaching** — plus the CV.
 
 ## Files
 
-| File | Page |
+| File | What it is |
 |---|---|
-| index.html | Home |
-| cv.pdf | CV (linked from Home; built from `~/Documents/_work_docs/cv/shinde-cv.tex`) |
-| research.html | Research: journal articles, book chapters, working papers |
-| teaching.html | Teaching: E340 row (syllabus) + "Course Book" paragraph (Chapter 1 sample PDF in `book/`; full draft by email only) |
-| style.css | All styling (IU crimson #990000 accent on white) |
+| `index.html` | Home: photo, short bio (incl. the Water Pollution Workshop and one line for students), buttons CV · Google Scholar · ORCID, then "Highlights from recent work" (one-line findings, text only) |
+| `research.html` | Research: Journal Articles, Book Chapters, Working Papers |
+| `teaching.html` | Teaching: E340 (syllabus) + "Course Book" (Chapter 1 sample; full draft by email) |
+| `style.css` | All styling (IBM Plex Sans, IU crimson #990000 as the only accent). Loaded as `style.css?v=13` |
+| `cv.pdf` | CV. Source: `~/Documents/_work_docs/cv/shinde-cv.tex` (kept outside this folder) |
+| `images/shinde.jpg` | Photo |
+| `papers/` | Paper PDFs (table below) |
+| `syllabi/e340-syllabus.pdf` | Syllabus (plain black and white, no dates or contact details) |
+| `book/e340-book-chapter1-sample.pdf` | Book sample, Chapter 1 |
+| `checkin/index.html` | E340 check-in: forwards the QR codes on the slides to the Shiny class app (not linked from the menu; keep it) |
+| `sitemap.xml`, `robots.txt`, `googlec304dff5b154af68.html` | Search engines (the last one is Google's site check; keep it) |
+
+### Paper PDFs
+
+Named `venueYEAR-short-title.pdf` (published), `rr-short-title.pdf` (revise and resubmit), `wp-short-title.pdf` (working paper).
+
+| Paper | File | Label on site |
+|---|---|---|
+| JEEM 2025 — Beyond the Canopy | papers/jeem2025-beyond-the-canopy.pdf | PDF (open access) |
+| PNAS 2023 — Collective Property Rights | papers/pnas2023-collective-property-rights.pdf | PDF (open access) |
+| Health Affairs Scholar 2026 — Primary Care and Weather | papers/has2026-primary-care-weather.pdf | PDF (open access) |
+| FPE 2024 — Tree Plantations in Sub-Saharan Africa | papers/fpe2024-tree-plantations.pdf | Author manuscript |
+| Book chapter 2022 — Tree Cover in Andhra Pradesh (published Routledge chapter) | papers/chapter2022-tree-cover-andhra-pradesh.pdf | PDF |
+| R&R JDE — Unintended Benefits of Large Irrigation Projects (SSRN 5439837) | papers/rr-irrigation-groundwater-recharge.pdf | Working paper draft |
+| WP — Gross External Damages of Water Pollution (NBER) | papers/wp-water-pollution-damages.pdf | Working paper draft |
+| WP — Clearing to Claim (RCI WP 14) | papers/wp-clearing-to-claim.pdf | Working paper draft |
+| WP — Local Governance in Brazil | papers/wp-local-governance-brazil.pdf | Working paper draft |
+| WP — Drought-Induced Deforestation | papers/wp-drought-deforestation.pdf | Working paper draft |
+
+JEEM 2027 (Land Registration) and EDE 2026 (Snowpack) are not open access: the site shows "Email me for a copy" + DOI. Two working papers have no posted draft and show "Email me for draft" (Groundwater command-and-control R&R; Thirteenth Month).
+
+Each PDF must be under 25 MB to upload in the browser (current files are all under 5 MB; compress images to ~150 dpi if needed).
+
+## Upload status
+
+**Checked against the live site on 2026-12-15.** Everything else is already live, including the new `cv.pdf`.
+
+1. **Upload** (Add file → Upload files; same names replace the old ones): `index.html` (consistent venue labels in Highlights), `README.md`.
+2. **Delete on GitHub** (open file → ⋯ → Delete file → Commit): `workshop.html`, `resources.html`, `research-pilot.html`, `resources-pilot.html`, `papers/jeem2026-land-registration-conflict.pdf`, `papers/ede2026-snowpack-winter-wheat.pdf`. These are still public at their old addresses; the two publisher PDFs should not be posted.
+3. Wait 1–2 minutes, open the site and hard-refresh (**Cmd + Shift + R**). The six deleted addresses should show 404.
+
+Keep `checkin/` (E340 QR codes point to it). Clear this section once the site is live.
+
+## Removed content (archived, not deleted)
+
+Everything taken off the site is in `~/Documents/_work_docs/site-archive/`:
+
+- `site-before-minimal-2026-12-06/` — full copy of the site before the 2026-12-06 redesign (Community and Students pages, Map, Research overview on Home, etc.)
+- `map-2026-12-06/` — `map.html`, `data/countries.geojson`, `map-styles.css`
+- `removed-2026-12-06/` — `workshop.html` (Community), `resources.html` (Students), the pilot pages, `slides/`, highlight figures, and the two non-open-access publisher PDFs
+
+To restore a page: copy it back into this folder, add its link to the menu in all pages, add it to `sitemap.xml`, and restore its styles from the archived copy of `style.css`.
+
+Papers not on the site (kept in the CV under Work in Progress): Forest Disease, Cassava, Tennessee soil, Save a Tree, Temperature Extremes. Move a paper to Working Papers once a draft exists or it is submitted. "The Agrarian Cost of Groundwater Depletion in India" (with Prashikdivya Gajbhiye and Matt Woerman) was removed 2026-12-01; David A. Keiser may be added as a coauthor if it returns.
+
+## Edit later
+
+On GitHub, open any file → pencil icon → edit → **Commit changes**. The site updates in about a minute. To preview locally first, open the file in Chrome (e.g. `open -a "Google Chrome" index.html`).
+
+- **New paper:** copy one `<li>` in the right section of `research.html` and change the text. Format: title, then "(with coauthors) Year. *Journal*, volume: pages." and the links. Show a status for working papers only if it is "Revise and resubmit at *Journal*"; never "Under review". If it is recent, consider a one-line finding under "Highlights from recent work" in `index.html` (keep it to about five). Highlight labels use full names, no abbreviations: "*Journal Name*, Year" (published), "Series Working Paper N, Year" (working paper), "Revise and resubmit, *Journal*".
+- **Post a draft:** put the PDF in `papers/` and change "Email me for draft" to `<a href="papers/wp-short-title.pdf">Working paper draft</a>`.
+- **New course:** copy one `<article class="row">` in `teaching.html`.
+- **Update the CV:** edit `~/Documents/_work_docs/cv/shinde-cv.tex`, run `latexmk -pdf shinde-cv.tex` there, copy `shinde-cv.pdf` here as `cv.pdf`, upload it. Keep paper titles and status the same as `research.html`. CV style: 11pt, four pages; grant lines "Funder, Grant type, Date (with coauthors)", no project titles; full names, with a short form in parentheses only if it is used again; no final periods on list lines.
+- **Update the book sample:** rebuild `E340_Textbook/build/sample_ch01/sample_ch01.tex` (latexmk, with `TEXINPUTS=style/vendor//:`), then copy the PDF to `book/e340-book-chapter1-sample.pdf`.
+- **After changing `style.css`:** bump `?v=13` to `?v=14` in all three HTML files so browsers fetch the new styles.
+- **Names and titles:** copy coauthor names exactly as printed on the paper; published titles, years and volumes follow Crossref (DOI); working papers follow the CV. Keep `index.html` and `research.html` consistent.
+- **Writing:** simple language, no contractions, no repeated text across pages.
 
 ## Sharing published papers
 
-- **Open access (CC BY / CC BY-NC-ND):** post the publisher PDF, labelled "PDF (open access)". This covers PNAS 2023, Health Affairs Scholar 2026 and JEEM 2025.
-- **Not open access (Elsevier JEEM 2027, Cambridge EDE 2026):** the site shows "Email me for a copy" + DOI (sending a copy to individual colleagues and students is allowed). Their publisher PDFs were moved out of the site folder (2026-12-06) because anything in this public repo can be downloaded by anyone. To post them properly, use your accepted manuscript (the final version after peer review, before typesetting) with a cover page, labelled "Author manuscript". For EDE you can also add a free Cambridge Core Share link (article page → Share).
-- **Author manuscripts already posted:** FPE 2024. It has a cover page with the citation, DOI link and required licence text (Elsevier: CC BY-NC-ND 4.0). Add the same kind of cover page to future accepted manuscripts.
-- **Routledge chapter:** `papers/chapter2022-tree-cover-andhra-pradesh.pdf` is the published (typeset) chapter, book pp. 154–180, labelled "PDF" — your choice (2026-11-14) over the accepted manuscript, which is kept at `~/Documents/_work_docs/chapter2022-tree-cover-andhra-pradesh-AAM.pdf`.
-- **Working papers:** labelled "Working paper draft".
+- **Open access** (PNAS 2023, Health Affairs Scholar 2026, JEEM 2025): publisher PDF, labelled "PDF (open access)". Strip any "Downloaded from … Indiana University" stamps from library downloads before posting.
+- **Not open access** (Elsevier JEEM 2027, Cambridge EDE 2026): "Email me for a copy" + DOI. To post them, use the accepted manuscript (after peer review, before typesetting) with a cover page (citation, DOI, licence), labelled "Author manuscript". For EDE a free Cambridge Core Share link also works. Never upload the publisher PDFs: everything in this public repo can be downloaded.
+- **FPE 2024:** accepted manuscript with cover page (Elsevier CC BY-NC-ND 4.0).
+- **Routledge chapter:** the published chapter, labelled "PDF" (your choice, 2026-11-14). The accepted manuscript is at `~/Documents/_work_docs/chapter2022-tree-cover-andhra-pradesh-AAM.pdf`.
+
+## Design
+
+IBM Plex Sans, white background, IU crimson links, no boxes or figures. A Joseph Shapiro-style theme (Georgia serif, black text, blue links) was previewed 2026-11-14 and not adopted; it is a small CSS override if wanted later.
+
+## Hosting notes
+
+- GitHub Pages on the free plan needs a public repository; everything in it is downloadable.
+- Custom domain (optional): buy one (~$12/yr), then GitHub **Settings → Pages → Custom domain** and follow the DNS instructions.
